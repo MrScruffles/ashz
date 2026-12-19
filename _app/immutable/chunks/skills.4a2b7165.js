@@ -1,4 +1,4 @@
-import{A as e}from"./index.cce3a9be.js";const d=`# Svelte
+import{A as e}from"./index.11836a20.js";const d=`# Svelte
 
 ---
 
